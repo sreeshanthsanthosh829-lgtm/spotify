@@ -1,0 +1,86 @@
+<html>
+  <head>
+    <title>Spotify Artist Box</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      h1 {
+        text-align: top center;
+        color: honeydew;
+      }
+      body {
+  background-color: #121212;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.artist-card {
+  width: 180px;
+  background-color: #181818;
+  padding: 16px;
+  border-radius: 10px;
+  text-align: center;
+  color: white;
+  transition: background 0.3s;
+  cursor: pointer;
+  margin: 20px;
+}
+
+.artist-card:hover {
+  background-color: #282828;
+}
+
+.artist-card img {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.artist-card h3 {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+.artist-card p {
+  font-size: 13px;
+  color: #b3b3b3;
+}
+
+    </style>
+  </head>
+  <body bgcolor="lightgreen">
+ <h1>ARTISTS</h1>
+    <div class="artist-card" onclick="artist1()">
+      <img
+        src="https://i.scdn.co/image/ab6761610000e5eb40c1d16c347c09e4fd3da226"
+        alt="Artist Image"
+        height="100px"
+      />
+      <h3>K.S HARISHANKAR</h3>
+    </div>
+     <script>
+      function artist1() {
+        window.location.href = "hari.html";
+      }
+    </script>
+
+
+    <div class="artist-card" onclick="artist2()">
+      <img
+        src="https://drytickets.com.au/assets/upload/celebrities/786-unni-menon.jpg"
+        alt="Artist Image"
+        height="100px"
+      />
+      <h3>UNNI MENON</h3>
+    </div>
+    <script>
+      function artist2() {
+        window.location.href = "unni.html";
+      }
+    </script>
+  </body>
+</html>

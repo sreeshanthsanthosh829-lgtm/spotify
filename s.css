@@ -1,0 +1,47 @@
+      img {
+        float: left;
+        margin-right: 10px;
+      }
+      .display {
+        display: flex;
+        align-items: center;
+        background-color: #033417; /* Slightly lighter background for the bar */
+        padding: 10px;
+        margin:10px;
+        border-radius: 25px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        width: 300px; /* Adjust size as needed */
+      }
+      .title h3 {
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+        margin: 0 0 4px 0;
+        /* Handle long text */
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .title h4 {
+        color: #fff;
+        font-size: 16px;
+        font-weight: bold;
+      }
+      .controls {
+        color: #fff;
+      }
+
+      pre {
+        color: #fff;
+      }
+      h3 {
+        color: #fff;
+      }
+
+
+
+
+      
+
+
+
